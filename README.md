@@ -6,6 +6,10 @@
 
 它允许 Claude 和其他 AI 助手通过 MCP 接口直接获取项目信息、机构详情和搜索结果。
 
+<a href="https://glama.ai/mcp/servers/@jincai/rootdata-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jincai/rootdata-mcp-server/badge" alt="RootData Server MCP server" />
+</a>
+
 ## Available Tools
 
 本服务器提供以下 MCP 工具：
